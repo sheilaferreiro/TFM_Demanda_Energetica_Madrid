@@ -1,0 +1,246 @@
+EDIFICIO,ID_EDIFICIO
+#N/D,1
+Almacén de la Villa,2
+Apartamentos Tutelados Retiro,3
+Aula de la Naturaleza de la Villa,4
+Biblioteca Ana María Matute,5
+Biblioteca Dámaso Alonso,6
+Biblioteca Eugenio Trías,7
+Biblioteca Francisco Ayala,8
+Biblioteca Gabriel García Márquez,9
+Biblioteca Gerardo Diego,10
+Biblioteca Gloria Fuertes,11
+Biblioteca Huerta de la Salud,12
+Biblioteca Iván de Vargas,13
+Biblioteca José Hierro,14
+Biblioteca José Saramago,15
+Biblioteca La Chata,16
+Biblioteca La Elipa - Islas Filipinas,17
+Biblioteca Manuel Vázquez Montalbán,18
+Biblioteca Mario Vargas Llosa,19
+Biblioteca María Lejárraga,20
+Biblioteca Miguel Delibes,21
+Biblioteca Pablo Neruda,22
+Biblioteca Pío Baroja,23
+Biblioteca Ángel González,24
+CC Agustín Díaz,25
+CC Alberto Sánchez+Biblioteca Portazgo,26
+CC Alfredo Kraus,27
+CC Bib Buena Vista,28
+CC Bohemios,29
+CC Buero Vallejo y Biblioteca Canillejas,30
+CC Carril del Conde,31
+CC Casa de Vacas,32
+CC Casa del Reloj,33
+CC Conde Duque,34
+CC Eduardo Chillida y Biblioteca Miguel Delibes,35
+CC Eduardo Úrculo & Biblioteca María Zambrano,36
+CC El Madroño + Bib. Vicálvaro,37
+CC El Torito,38
+CC Federico Chueca,39
+CC Fernando Lázaro Carreter,40
+CC Fernando de los Ríos,41
+CC Fernando de los Ríos Y Biblioteca Aluche,42
+CC Francisco Fatou,43
+CC Galileo,44
+CC Hortaleza,45
+CC José Luis López Vázquez,46
+CC Juan Genovés,47
+CC Julio Cortázar,48
+CC La Elipa y CSS Santa Felicidad,49
+CC La Vaguada,50
+CC Las Californias,51
+CC Lavapiés,52
+CC Lope de Vega -  Ag. Empleo,53
+CC Los Rosales,54
+CC Mercado de Ibiza,55
+CC Meseta de Orcasitas,56
+"CC Nicolás Salmerón (CC, EM María Rodrigo y Bib. Fco. Ibáñez)",57
+CC Nuevas Dependencias Casa del Reloj,58
+CC Orcasur y Biblioteca Gabriel Garcia Marquez,59
+CC Pozo del Tío Raimundo,60
+CC Príncipe de Asturias,61
+CC Rafael Altamira,62
+CC Rubén Darío (ahora CAF2),63
+CC San Francisco La Prensa,64
+CC Santa Petronila,65
+CC Sara Montiel,66
+CC Valdebernardo y Biblioteca Francisco Ayala,67
+CC Villa de Barajas (ampliacion),68
+CC y CM San Juan Bautista,69
+CC/BPM Gloria Fuertes,70
+CD Gertrudis de la Fuente,71
+CDI Arganzuela,72
+CDI Arganzuela Mayores,73
+CDM Alfredo Goyeneche,74
+CDM Aluche,75
+CDM Antiguo Canódromo,76
+CDM Antonio Díaz Miguel,77
+CDM Arganzuela La Fundi,78
+CDM Barajas,79
+CDM Casa de Campo,80
+CDM Cerro Almodóvar,81
+CDM Concepción,82
+CDM Daoíz y Velarde,83
+CDM El Espinillo,84
+CDM Entrevías,85
+CDM Faustina Valladolid - Valdebernardo,86
+CDM Fernando Martín,87
+CDM Francisco Fernández Ochoa,88
+CDM Fuente del Berro,89
+CDM Félix Rubio,90
+CDM Gallur,91
+CDM Gimnasio Moscardó,92
+CDM Hortaleza,93
+CDM José María Cagigal,94
+CDM La Almudena,95
+CDM La Elipa,96
+CDM La Masó,97
+CDM La Mina,98
+CDM La mina,99
+CDM Las Cruces,100
+CDM Luis Aragonés,101
+CDM Margot Molés - Vicálvaro,102
+CDM María Jesús Rosa,103
+CDM Miguel Guillen Prim,104
+CDM Moratalaz,105
+CDM Orcasitas,106
+CDM Orcasur,107
+CDM Palomeras,108
+CDM Plata y Castañar,109
+CDM Playa Victoria,110
+CDM Pradillo,111
+CDM Pueblo Nuevo,112
+CDM Raúl González,113
+CDM Samaranch,114
+CDM San Blas,115
+CDM San Cristóbal,116
+CDM San Juan Bautista,117
+CDM Vicente del Bosque,118
+CDM Wilfred Agbonavbare - Alberto García,119
+CDM Ángel Nieto - Puente de Vallecas,120
+CEIP Alberto Alcocer,121
+CEIP Arquitecto Gaudí,122
+CEIP Bolivia,123
+CEIP Ciudad de Roma,124
+CEIP Claudio Moyano,125
+CEIP Concepción Arenal,126
+CEIP Cristóbal Colón,127
+CEIP Escuelas Aguirre,128
+CEIP Fernando el Católico,129
+CEIP Isaac Albéniz,130
+CEIP Isaac Peral,131
+CEIP Joaquín Dicenta,132
+CEIP José Calvo Sotelo,133
+CEIP Madroño,134
+CEIP Ntra Sra Fuencisla,135
+CEIP Ntra Sra de la Almudena,136
+CEIP Ntra Sra de la Paloma,137
+CEIP Padre Poveda,138
+CEIP Patriarca Obispo Elio Garay,139
+CEIP Pi i Margall,140
+CEIP Pradolongo,141
+CEIP Puerto Rico,142
+CEIP Residencia San Ildefonso,143
+CEIP Rufino Blanco,144
+CEIP San Isidoro,145
+CEIP San Juan de la Cruz,146
+CEIP Vázquez de Mella,147
+CMM Acuario,148
+CMM Antonio Mingote,149
+CMM El Almendro,150
+CMM Islas Filipinas,151
+CMM La Estrella - Carmen Martín Gaite,152
+CMM Orcasur,153
+CMM Villa Vallecas,154
+CMM y CSS Luis Vives,155
+CS Teresa de Calcuta,156
+CSC Alfonso XII,157
+CSC Almirante Churruca,158
+CSC Cánovas del Castillo,159
+CSC García Lorca,160
+CSC José Espronceda,161
+CSC La Elipa - Islas Filipinas,162
+CSC Marconi,163
+CSC Montecarmelo,164
+CSC Oporto,165
+CSC Rosario de Acuña,166
+CSC Villa de Barajas,167
+CSC Ágata,168
+CSCJ Moratalaz,169
+CSS Entrevías,170
+CSS Guindalera,171
+CSS José Villarreal,172
+CSS Puerto de las Pilas,173
+CSS San Filiberto,174
+CSS San Vicente de Paul,175
+Casa Consistorial - Casa de la Villa,176
+Centro Integral de Formación de Seguridad y Emergencias,177
+Centro Municipal de Salud Comunitaria Fuencarral,178
+Centro Municipal de Salud Comunitaria Villaverde,179
+Centro de Acogida San Isidro,180
+Centro de Apoyo a las Familias CAF 2 Josefina Represa,181
+Centro de Mayores San Francisco,182
+Centro de Protección Animal,183
+Centro de día Ascao,184
+Complejo Albarracín 33 - Movilidad y Sede IAM,185
+"Complejo Antonio Machado (CC, CM, Bib y EM)",186
+Complejo Ascao - Pablo Neruda,187
+Complejo Barceló,188
+Complejo La Elipa - Islas Filipinas,189
+Complejo La Vaguada,190
+Complejo Moratalaz,191
+Complejo Sanchinarro,192
+EI Osa Menor,193
+Edificio Anexo al Escenario del Auditorio Cerro Almodovar,194
+Edificio Movilidad,195
+IDM La Bombilla,196
+Instituto Fabiola de Mora y Aragon,197
+JMD Arganzuela,198
+JMD Barajas,199
+JMD Carabanchel,200
+JMD Centro,201
+JMD Chamartín,202
+JMD Chamberí,203
+JMD Ciudad Lineal,204
+JMD Fuencarral,205
+JMD Hortaleza,206
+JMD Latina,207
+JMD Moratalaz,208
+JMD Puente de Vallecas,209
+JMD Retiro,210
+JMD San Blas,211
+JMD San Blas-Canillejas,212
+JMD Tetuán,213
+JMD Usera,214
+JMD Vicálvaro,215
+JMD Villa de Vallecas,216
+JMD Villaverde,217
+JMD Villaverde Anexo,218
+Jefatura del Cuerpo y Parque de Bomberos 2,219
+Madrid Emprende,220
+Mares Villaverde Mares de Alimentación y Cuidado,221
+Museo Imprenta Municipal,222
+Museo de Historia,223
+Pabellón Jesús Rollán,224
+Palacio Cibeles,225
+Parque de Bomberos 11,226
+Parque de Bomberos 6,227
+Parque de Bomberos 7,228
+Parque de Bomberos 8,229
+Planetario de Madrid,230
+Samur Base 0,231
+Samur Base 14,232
+Sede AG Hacienda,233
+Sede AG Hacienda y Personal - Tesoreria del Ayuntamiento,234
+Sede AG Seguridad y Emergencias,235
+Sede IAM,236
+Sede Madrid Salud,237
+Silo Biblioteca Huerta de la Salud,238
+UID Moncloa-Aravaca,239
+UID Villa de Vallecas,240
+Vivero de Empresas de Carabanchel (Madrid Emprende),241
+Vivero de Estufas del Retiro,242
+Vivero de La Rosaleda (Parque del Oeste),243
+Vivero de Migas Calientes,244
+Vivero de la Casa de Campo,245

@@ -1,0 +1,43 @@
+{
+  "TIPOEDIFICIO": {
+    "0": "Centros administrativos",
+    "1": "Centros culturales y bibliotecas",
+    "2": "Centros deportivos",
+    "3": "Centros escolares",
+    "4": "Centros mixtos",
+    "5": "Centros sociales",
+    "6": "Otras dependencias",
+    "7": "Salud",
+    "8": "Seguridad y emergencias"
+  },
+  "TEMPORADA": {
+    "0": "Invierno",
+    "1": "Otoño",
+    "2": "Primavera",
+    "3": "Verano"
+  },
+  "DISTRITO": {
+    "0": "ARGANZUELA",
+    "1": "BARAJAS",
+    "2": "CARABANCHEL",
+    "3": "CENTRO",
+    "4": "CHAMARTIN",
+    "5": "CHAMBERI",
+    "6": "CIUDAD LINEAL",
+    "7": "FUENCARRAL-EL PARDO",
+    "8": "HORTALEZA",
+    "9": "LATINA",
+    "10": "MONCLOA-ARAVACA",
+    "11": "MORATALAZ",
+    "12": "PROCESADO",
+    "13": "PUENTE DE VALLECAS",
+    "14": "RETIRO",
+    "15": "SALAMANCA",
+    "16": "SAN BLAS-CANILLEJAS",
+    "17": "TETUAN",
+    "18": "USERA",
+    "19": "VICALVARO",
+    "20": "VILLA DE VALLECAS",
+    "21": "VILLAVERDE"
+  }
+}

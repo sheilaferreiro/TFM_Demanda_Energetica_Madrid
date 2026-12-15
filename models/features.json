@@ -1,0 +1,18 @@
+{
+  "FEATURES": [
+    "ANNO",
+    "MES",
+    "MES_SEN",
+    "MES_COS",
+    "TRIMESTRE",
+    "TIPOEDIFICIO_COD",
+    "TEMPORADA_COD",
+    "DISTRITO_COD",
+    "CONSUMO_LAG1",
+    "CONSUMO_LAG2",
+    "CONSUMO_LAG12",
+    "MEDIA_MOVIL_3M"
+  ],
+  "TARGET": "CONSUMO_TOTAL",
+  "CORTE": "2023-12-31"
+}
