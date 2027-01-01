@@ -1,0 +1,17 @@
+# Versiones tomadas de las salidas de los notebooks (01 a 03 y 05).
+# Las que van sin versión: ejecuta `pip list` en tu entorno y fíjalas aquí para una reproducción exacta.
+pandas==2.3.3
+numpy==1.26.4
+matplotlib
+seaborn
+openpyxl          # necesario para leer el Excel con pandas
+scikit-learn
+statsmodels
+xgboost==3.2.0
+tensorflow==2.20.0
+plotly==6.7.0
+jupyterlab
+
+# Notebook 4 (SHAP): se ejecuta en Google Colab, que ya incluye casi todo lo anterior.
+# Versiones de la ejecución incluida: shap 0.54.1, xgboost 3.4.1, numpy 2.4.6.
+# shap

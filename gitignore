@@ -1,0 +1,13 @@
+# Jupyter
+.ipynb_checkpoints/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Sistema
+.DS_Store
+Thumbs.db
+# Archivos temporales de los notebooks
+img_shap.zip
+*.zip
